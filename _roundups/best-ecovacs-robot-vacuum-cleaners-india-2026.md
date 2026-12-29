@@ -3,6 +3,7 @@ title: "Best Ecovacs Robot Vacuum Cleaners in India 2026"
 date: 2026-11-24
 description: "Best Ecovacs Deebot robot vacuums in India 2026, from the budget N30 to the flagship X12 OmniCyclone, compared on price, features and who each suits."
 category: robot-vacuums
+image: /assets/images/2026-11-24-robot-vacuums-hero.jpg
 ---
 
 *Prices mentioned were checked on 24 November 2026. Robot vacuum prices in India change often, especially during sales, so check the current price before you buy.*

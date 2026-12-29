@@ -8,6 +8,7 @@ price: "14,999"
 currency: "Rs "
 asin: B08GJ57MKL
 affiliate_tag: coralsnadhill-21
+image: /assets/images/2026-11-18-coway-air-purifier-hero.jpg
 ---
 
 *Prices mentioned were verified at the time of writing. Prices on Amazon change frequently - tap the Buy Now on Amazon button to see the exact current price.*

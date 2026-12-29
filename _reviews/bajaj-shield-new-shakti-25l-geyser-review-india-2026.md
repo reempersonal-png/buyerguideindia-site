@@ -8,6 +8,7 @@ price: null
 currency: "Rs "
 asin: B097R3XH9R
 affiliate_tag: coralsnadhill-21
+image: /assets/images/2026-11-18-bajaj-geyser-hero.jpg
 ---
 
 *Prices on Amazon change frequently - tap the Buy Now on Amazon button to see the exact current price.*

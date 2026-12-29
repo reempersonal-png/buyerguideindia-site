@@ -8,6 +8,7 @@ price: "2,679"
 currency: "Rs "
 asin: B00AK3XHM0
 affiliate_tag: coralsnadhill-21
+image: /assets/images/2026-11-18-usha-room-heater-hero.jpg
 ---
 
 *Prices mentioned were verified at the time of writing. Prices on Amazon change frequently - tap the Buy Now on Amazon button to see the exact current price.*
